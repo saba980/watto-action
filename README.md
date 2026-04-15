@@ -63,3 +63,4 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENS
 The icon is taken from MITK, which is licensed under the BSD 3-Clause License. Check the [respective attribution](src/main/resources/icon/attribution.txt) for more information.
 # watto-action
 # watto-action
+# watto-action
